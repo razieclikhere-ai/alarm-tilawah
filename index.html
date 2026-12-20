@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alarm Tilawah — Bangun Saat Fajar Lewat Lantunan Ayat</title>
+  <meta name="description" content="Alarm Tilawah adalah aplikasi alarm Al-Qur'an 100% offline dengan kecerdasan buatan penyimak bacaan kata demi kata, pembuka Basmalah otomatis, edukasi sains bangun fajar, Mushaf 30 Juz, jadwal shalat Kemenag, dan kompas kiblat AR." />
+  <link rel="icon" type="image/png" href="assets/brand/Logo.png" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <!-- Architectural Top Navigation -->
+  <header class="navbar" id="topNav">
+    <div class="container nav-inner">
+      <a href="#simulasi" class="brand">
+        <img src="assets/brand/Logo.png" alt="Logo Alarm Tilawah" class="brand-logo" />
+        <span class="brand-title">Alarm Tilawah</span>
+        <span class="brand-version">v1.0.39</span>
+      </a>
+
+      <nav aria-label="Navigasi utama">
+        <ul id="navLinks" class="nav-links">
+          <li><a href="#simulasi">Simulasi</a></li>
+          <li><a href="#edukasi">Edukasi</a></li>
+          <li><a href="#fitur">Fitur</a></li>
+          <li><a href="#video-galeri">Film &amp; Layar</a></li>
+          <li><a href="#cara-pasang">Instalasi</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Ganti tema tampilan" title="Ganti Tema">
+          <svg id="iconMoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg id="iconSun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2M12 19.5v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2.5 12h2M19.5 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <a href="https://github.com/razieclikhere-ai/alarm-tilawah/releases/download/v1.0.39/AlarmTilawah-v1.0.39.apk" data-apk-link download="AlarmTilawah-v1.0.39.apk" class="btn btn-brass btn-sm nav-cta-desktop">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+          Unduh APK
+        </a>
+        <button id="menuToggle" class="icon-btn hamburger" type="button" aria-label="Buka menu navigasi">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <!-- SEKSI I: HERO 50:50 SIMETRIS + LIVE AUDIO SMARTPHONE SIMULATOR     -->
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <section id="simulasi" class="hero-stage">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="grain-layer" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="bismillah-row">
+            <span class="bismillah-arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
+            <span class="hairline-sep" aria-hidden="true"></span>
+            <span class="eyebrow-mono">WAKAF DIGITAL &middot; 100% OFFLINE</span>
+          </div>
+
+          <h1 class="hero-headline">
+            Bangun saat fajar.<br />
+            Sadar penuh lewat <span class="headline-accent">lantunan ayat.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Mengakhiri kebiasaan mematikan alarm sambil tertidur. Alarm Tilawah mengunci dering hingga Anda melantunkan ayat target &mdash; disimak kata demi kata oleh AI yang bekerja sepenuhnya di perangkat Anda, tanpa internet.
+          </p>
+
+          <!-- Symmetrical CTA Stack: 1 Full-Width + 2 Equal 50/50 -->
+          <div class="cta-stack">
+            <a href="https://github.com/razieclikhere-ai/alarm-tilawah/releases/download/v1.0.39/AlarmTilawah-v1.0.39.apk" data-apk-link download="AlarmTilawah-v1.0.39.apk" class="btn btn-brass btn-lg cta-primary-full">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+              <span>Unduh Aplikasi Android</span>
+              <span class="btn-meta">APK v1.0.39 &middot; 161.3 MB</span>
+            </a>
+            <div class="cta-pair">
+              <button id="openQrModal" type="button" class="btn btn-glass btn-lg">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM18 14h3M14 18v3"/></svg>
+                Buka di HP (QR)
+              </button>
+              <a href="#video-galeri" class="btn btn-glass btn-lg">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                Tonton Film (01:30)
+              </a>
+            </div>
+          </div>
+
+          <!-- Symmetrical 4-Box Metrics Grid -->
+          <div class="spec-grid">
+            <div class="spec-card">
+              <strong>100%</strong>
+              <span>Offline Penuh</span>
+            </div>
+            <div class="spec-card">
+              <strong>0 ms</strong>
+              <span>Siap Usai 3&ndash;2&ndash;1</span>
+            </div>
+            <div class="spec-card">
+              <strong>30 Juz</strong>
+              <span>Auto-Resume</span>
+            </div>
+            <div class="spec-card">
+              <strong>0 Iklan</strong>
+              <span>Wakaf Gratis</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flagship Titanium Smartphone Simulator -->
+        <div class="sim-column">
+          <div class="sim-controls-bar">
+            <span class="sim-status-label">
+              <span class="live-dot" aria-hidden="true"></span>
+              SIMULATOR INTERAKTIF
+            </span>
+            <button id="soundToggle" type="button" class="sound-btn" aria-pressed="true" title="Nyalakan atau matikan audio">
+              <svg id="icoVolOn" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              <svg id="icoVolOff" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+              <span id="soundLabel">Audio Asli</span>
+            </button>
+          </div>
+
+          <div id="livePhone" class="titanium-phone" data-state="setup">
+            <div class="phone-inner-bezel">
+              <div class="dynamic-island">
+                <span class="island-cam" aria-hidden="true"></span>
+                <span id="islandMicDot" class="island-indicator" aria-hidden="true"></span>
+              </div>
+
+              <div class="phone-screen-body">
+                <div class="ios-status">
+                  <span id="simClockTop">04:45</span>
+                  <span class="ios-signals">
+                    <svg width="13" height="10" viewBox="0 0 13 10" fill="currentColor"><rect x="0" y="6" width="2.2" height="4" rx="0.6"/><rect x="3.5" y="4" width="2.2" height="6" rx="0.6"/><rect x="7" y="2" width="2.2" height="8" rx="0.6"/><rect x="10.5" y="0" width="2.2" height="10" rx="0.6"/></svg>
+                    <span>96%</span>
+                  </span>
+                </div>
+
+                <!-- STATE 1: SETUP -->
+                <div id="screenSetup" class="app-view active">
+                  <div class="app-top-bar">
+                    <div>
+                      <div class="app-top-title">Konfigurasi Alarm</div>
+                      <div class="app-top-sub">Uji dengan audio asli aplikasi</div>
+                    </div>
+                    <span class="chip-neutral">Mode Ketat</span>
+                  </div>
+
+                  <div class="app-body-scroll">
+                    <div class="sim-panel">
+                      <div class="sim-panel-label">Waktu Bangun</div>
+                      <div class="seg-pair">
+                        <button type="button" class="seg-opt active" data-time="04:45" data-label="Subuh">
+                          <strong>04:45</strong><span>Subuh</span>
+                        </button>
+                        <button type="button" class="seg-opt" data-time="03:30" data-label="Tahajud">
+                          <strong>03:30</strong><span>Tahajud</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="sim-panel">
+                      <div class="sim-panel-label">Target Tilawah (Al-Ikhlas)</div>
+                      <div class="seg-pair">
+                        <button type="button" class="seg-opt" data-ayat="1">
+                          <strong>1 Ayat</strong><span>Ringkas</span>
+                        </button>
+                        <button type="button" class="seg-opt active" data-ayat="3">
+                          <strong>3 Ayat</strong><span>Disarankan</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="sim-panel">
+                      <div class="sim-panel-label">Nada Alarm Asli</div>
+                      <div class="seg-pair">
+                        <button type="button" class="seg-opt active" data-tone="adzan">
+                          <strong>Adzan</strong><span>Subuh Asli</span>
+                        </button>
+                        <button type="button" class="seg-opt" data-tone="beep">
+                          <strong>Beep</strong><span>Lembut</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="sim-note-row">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                      <span>Basmalah otomatis aktif khusus mengaji alarm.</span>
+                    </div>
+                  </div>
+
+                  <div class="app-footer-bar">
+                    <button id="btnRingNow" type="button" class="sim-btn sim-btn-brass">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                      Bunyikan Alarm Sekarang
+                    </button>
+                  </div>
+                </div>
+
+                <!-- STATE 2: RINGING -->
+                <div id="screenRinging" class="app-view">
+                  <div class="ring-stage">
+                    <span id="ringLabel" class="ring-kicker">ALARM SUBUH</span>
+                    <div class="ring-status-pill">
+                      <span class="pulse-dot-red" aria-hidden="true"></span>
+                      BERDERING &middot; MODE KETAT
+                    </div>
+                    <div id="ringTime" class="ring-digits">04:45</div>
+                    <div id="ringToneLabel" class="ring-sub">WIB &middot; Memutar Adzan Subuh</div>
+
+                    <div class="wave-frame">
+                      <canvas id="audioWaveRing" width="244" height="34" aria-label="Gelombang audio alarm"></canvas>
+                    </div>
+
+                    <div class="sim-mission-box">
+                      <div class="sim-mission-head">
+                        <span>MISI WAJIB</span>
+                        <span class="chip-emerald">Mikrofon Siap</span>
+                      </div>
+                      <strong id="ringMissionText">Al-Ikhlas &middot; 3 Ayat + Basmalah</strong>
+                    </div>
+
+                    <div id="lockWarning" class="lock-banner" role="alert">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                      <span>Mode Ketat aktif &mdash; terkunci hingga bacaan tuntas.</span>
+                    </div>
+                  </div>
+
+                  <div class="app-footer-bar stack">
+                    <button id="btnStartRecite" type="button" class="sim-btn sim-btn-brass">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
+                      Mulai Mengaji
+                    </button>
+                    <button id="btnTryForceStop" type="button" class="sim-btn sim-btn-subtle">
+                      Matikan Tanpa Mengaji
+                    </button>
+                  </div>
+                </div>
+
+                <!-- STATE 3: COUNTDOWN 3-2-1 -->
+                <div id="screenCountdown" class="app-view">
+                  <div class="countdown-stage">
+                    <div class="countdown-glass">
+                      <span class="chip-emerald">SISTEM SIAP &middot; REALTIME</span>
+                      <div class="cd-ring-box">
+                        <svg class="cd-svg" viewBox="0 0 100 100">
+                          <circle class="cd-track" cx="50" cy="50" r="42"></circle>
+                          <circle id="cdProgress" class="cd-arc" cx="50" cy="50" r="42"></circle>
+                        </svg>
+                        <span id="cdNumber" class="cd-num">3</span>
+                      </div>
+                      <strong>Tarik Napas Sejenak</strong>
+                      <p>Model AI &amp; mikrofon telah aktif lebih dulu. Diawali Basmalah otomatis.</p>
+                      <button id="btnSkipCountdown" type="button" class="cd-skip-btn">Lewati hitungan</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- STATE 4: RECITE -->
+                <div id="screenRecite" class="app-view recite-surface">
+                  <div class="app-top-bar">
+                    <div>
+                      <div class="app-top-title">Surah Al-Ikhlas</div>
+                      <div id="reciteMeta" class="app-top-sub">Progres Kata &middot; 0%</div>
+                    </div>
+                    <canvas id="audioWaveRecite" width="66" height="22" aria-label="Spektrum suara"></canvas>
+                  </div>
+
+                  <div class="progress-rail">
+                    <div id="reciteProgressFill" class="progress-fill"></div>
+                  </div>
+
+                  <div id="reciteScroll" class="app-body-scroll recite-scroll"></div>
+
+                  <div id="reciteStatusMsg" class="recite-status-line">
+                    Putar Murattal asli, pakai mikrofon, atau ketuk kata Arab.
+                  </div>
+
+                  <div class="app-footer-bar stack">
+                    <button id="btnAutoRecite" type="button" class="sim-btn sim-btn-emerald">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                      <span id="autoReciteLabel">Putar Murattal &amp; Simak AI</span>
+                    </button>
+                    <button id="btnRealMic" type="button" class="sim-btn sim-btn-subtle">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
+                      <span id="realMicLabel">Gunakan Mikrofon Asli</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- STATE 5: DONE -->
+                <div id="screenDone" class="app-view">
+                  <div class="done-stage">
+                    <div class="done-svg-wrap">
+                      <svg viewBox="0 0 64 64" width="64" height="64">
+                        <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="3" class="check-circle"/>
+                        <path d="M20 33l8 8 16-17" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" class="check-tick"/>
+                      </svg>
+                    </div>
+                    <h3>Alhamdulillah, Misi Selesai</h3>
+                    <p>Alarm dimatikan permanen dan setelan perangkat kembali normal.</p>
+                    <ul class="done-verify-list">
+                      <li>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                        Alarm dimatikan permanen
+                      </li>
+                      <li>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                        Mode Jangan Ganggu (DND) dipulihkan
+                      </li>
+                      <li>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                        Siap ditutup 1 ketukan
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="app-footer-bar stack">
+                    <a href="https://github.com/razieclikhere-ai/alarm-tilawah/releases/download/v1.0.39/AlarmTilawah-v1.0.39.apk" data-apk-link download="AlarmTilawah-v1.0.39.apk" class="sim-btn sim-btn-brass">
+                      Unduh APK Resmi
+                    </a>
+                    <button id="btnRestartSim" type="button" class="sim-btn sim-btn-subtle">
+                      Ulangi Simulasi
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase Navigation matched to chassis width -->
+          <div class="phase-nav" role="tablist" aria-label="Lompat fase simulasi">
+            <button type="button" class="phase-btn active" data-goto="setup">01 Setel</button>
+            <button type="button" class="phase-btn" data-goto="ringing">02 Dering</button>
+            <button type="button" class="phase-btn" data-goto="countdown">03 Standby</button>
+            <button type="button" class="phase-btn" data-goto="recite">04 Tilawah</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <!-- SEKSI II (BARU): EDUKASI — SAINS & ADAB BANGUN FAJAR                -->
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <section id="edukasi" class="paper-section alt-surface">
+      <div class="container">
+        <div class="editorial-head centered">
+          <div class="editorial-kicker symmetric">
+            <span class="kicker-line" aria-hidden="true"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></svg>
+            <span>EDUKASI &amp; SAINS BANGUN FAJAR</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></svg>
+            <span class="kicker-line" aria-hidden="true"></span>
+          </div>
+          <h2 class="editorial-title">Mengapa metode ini efektif memutus inersia tidur?</h2>
+          <p class="editorial-desc">Pelajari cara kerja kognitif 90 detik pertama saat bangun, kaidah adab Basmalah, serta bagaimana privasi suara Anda dijaga sepenuhnya.</p>
+        </div>
+
+        <!-- 90-Second Sleep Inertia Timeline Simulator -->
+        <div class="edu-timeline-card">
+          <div class="edu-tabs" role="tablist" aria-label="Pilih fase 90 detik bangun fajar">
+            <button type="button" class="edu-tab active" data-inertia="0">
+              <span class="edu-time">Detik 0&ndash;15</span>
+              <strong>Refleks Bawah Sadar</strong>
+            </button>
+            <button type="button" class="edu-tab" data-inertia="1">
+              <span class="edu-time">Detik 15&ndash;30</span>
+              <strong>Jeda Tenang 3&ndash;2&ndash;1</strong>
+            </button>
+            <button type="button" class="edu-tab" data-inertia="2">
+              <span class="edu-time">Detik 30&ndash;90</span>
+              <strong>Aktivasi Lisan &amp; Kognitif</strong>
+            </button>
+          </div>
+
+          <div class="inertia-compare">
+            <div class="compare-col ordinary">
+              <div class="compare-head">
+                <span class="compare-tag muted">Alarm Biasa</span>
+                <span id="ordMeterTxt" class="meter-num">15%</span>
+              </div>
+              <div class="meter-track"><div id="ordMeterBar" class="meter-fill ord" style="width:15%"></div></div>
+              <p id="ordDesc">Tangan menekan tombol berhenti secara refleks tanpa membuka mata penuh. Otak tetap berada di fase kantuk dan sangat mudah kembali tertidur.</p>
+            </div>
+
+            <div class="compare-col tilawah">
+              <div class="compare-head">
+                <span class="compare-tag accent">Alarm Tilawah</span>
+                <span id="tilMeterTxt" class="meter-num accent">35%</span>
+              </div>
+              <div class="meter-track"><div id="tilMeterBar" class="meter-fill til" style="width:35%"></div></div>
+              <p id="tilDesc">Tombol matikan terkunci oleh Mode Ketat. Perhatian langsung diarahkan untuk menekan Mulai Mengaji agar dering berhenti sementara.</p>
+            </div>
+          </div>
+
+          <div id="inertiaInsight" class="inertia-insight">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <span><strong>Fakta Sleep Inertia:</strong> Mematikan alarm hanya dengan satu sentuhan tangan tidak mengaktifkan korteks prefrontal sehingga kesadaran penuh tertunda hingga 15&ndash;30 menit.</span>
+          </div>
+        </div>
+
+        <!-- 3 Educational Learning Modules -->
+        <div class="modules-box">
+          <div class="module-tabs" role="tablist" aria-label="Pilih modul edukasi">
+            <button type="button" class="module-btn active" data-mod="basmalah">01 &middot; Adab &amp; Fikih Basmalah</button>
+            <button type="button" class="module-btn" data-mod="privacy">02 &middot; Arsitektur AI &amp; Privasi</button>
+            <button type="button" class="module-btn" data-mod="permissions">03 &middot; Transparansi Izin Android</button>
+          </div>
+          <div id="moduleContent" class="module-content"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <!-- SEKSI III: ARSITEKTUR FITUR (MASTER-DETAIL 50:50)                   -->
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <section id="fitur" class="paper-section">
+      <div class="container">
+        <div class="editorial-head centered">
+          <div class="editorial-kicker symmetric">
+            <span class="kicker-line" aria-hidden="true"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></svg>
+            <span>ARSITEKTUR FITUR</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/></svg>
+            <span class="kicker-line" aria-hidden="true"></span>
+          </div>
+          <h2 class="editorial-title">Empat pilar utama dalam satu aplikasi ibadah harian.</h2>
+        </div>
+
+        <div class="master-detail">
+          <div class="pillar-list" role="tablist" aria-label="Empat pilar fitur">
+            <button type="button" class="pillar-item active" data-pillar="0">
+              <div class="pillar-progress"><span class="pillar-progress-fill"></span></div>
+              <span class="pillar-num">01</span>
+              <div class="pillar-text">
+                <h3>Gerbang Tilawah &amp; Mode Ketat</h3>
+                <p>Mengunci tombol matikan dan memulihkan setelan Jangan Ganggu (DND) Android secara otomatis begitu bacaan selesai.</p>
+              </div>
+            </button>
+
+            <button type="button" class="pillar-item" data-pillar="1">
+              <div class="pillar-progress"><span class="pillar-progress-fill"></span></div>
+              <span class="pillar-num">02</span>
+              <div class="pillar-text">
+                <h3>AI Penyimak Per Kata &amp; Basmalah</h3>
+                <p>Model Zipformer Arab 69 MB berjalan 100% di HP Anda. Mengaji alarm otomatis diawali Basmalah, kecuali At-Taubah &amp; Al-Fatihah:1.</p>
+              </div>
+            </button>
+
+            <button type="button" class="pillar-item" data-pillar="2">
+              <div class="pillar-progress"><span class="pillar-progress-fill"></span></div>
+              <span class="pillar-num">03</span>
+              <div class="pillar-text">
+                <h3>Mushaf 30 Juz &amp; Simak AI</h3>
+                <p>Lengkap teks Arab, transliterasi Latin, dan arti Indonesia. Sorotan hijau menandai ayat yang tuntas serta menjaga layar tetap menyala.</p>
+              </div>
+            </button>
+
+            <button type="button" class="pillar-item" data-pillar="3">
+              <div class="pillar-progress"><span class="pillar-progress-fill"></span></div>
+              <span class="pillar-num">04</span>
+              <div class="pillar-text">
+                <h3>Izin 1 Layar &amp; Utilitas Ibadah</h3>
+                <p>Kalibrasi izin Android dan panduan OEM Vivo/iQOO dalam satu layar, lengkap Jadwal Shalat Kemenag RI dan Kompas Kiblat AR offline.</p>
+              </div>
+            </button>
+          </div>
+
+          <div id="pillarStage" class="pillar-stage">
+            <img id="stageArt" src="assets/art/dawn_sanctuary.jpg" alt="" class="stage-bg-art" aria-hidden="true" />
+            <div class="stage-scrim" aria-hidden="true"></div>
+            <div class="stage-mockup-wrap">
+              <img id="stageScreen" src="assets/screens/ring.jpg" alt="Pratinjau Gerbang Tilawah" class="stage-phone-img" />
+            </div>
+            <div id="stageSpecs" class="stage-specs"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <!-- SEKSI IV: FILM 01:30 & FILMSTRIP + INSPEKSI EDUKATIF (SAMA TINGGI)  -->
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <section id="video-galeri" class="cinema-section">
+      <div class="container">
+        <div class="editorial-head centered dark-head">
+          <div class="editorial-kicker symmetric light">
+            <span class="kicker-line light" aria-hidden="true"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <span>FILM &amp; ANTARMUKA</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <span class="kicker-line light" aria-hidden="true"></span>
+          </div>
+          <h2 class="editorial-title">Lihat seluruh alur penggunaan secara nyata.</h2>
+        </div>
+
+        <div class="cinema-grid">
+          <div class="cinema-player-wrap">
+            <div class="cinema-frame">
+              <video id="promoVideo" controls preload="metadata" poster="assets/screens/login.jpg" playsinline>
+                <source src="assets/video/Promo-AlarmTilawah-9x16.mp4" type="video/mp4" />
+                Browser Anda tidak mendukung pemutaran video MP4.
+              </video>
+              <button id="videoOverlayBtn" type="button" class="video-play-overlay" aria-label="Putar film promosi 1 menit 30 detik">
+                <span class="play-ring">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
+                </span>
+                <span class="play-meta">01:30 &middot; 1080p</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="filmstrip-panel">
+            <div class="filmstrip-toolbar">
+              <div class="filter-bar" role="tablist" aria-label="Filter tampilan aplikasi">
+                <button type="button" class="filter-btn active" data-filter="all">Semua (10)</button>
+                <button type="button" class="filter-btn" data-filter="alarm">Alur Alarm</button>
+                <button type="button" class="filter-btn" data-filter="quran">Mushaf &amp; AI</button>
+                <button type="button" class="filter-btn" data-filter="sistem">Sistem</button>
+              </div>
+              <div class="arrow-pair">
+                <button id="slidePrev" type="button" class="arrow-btn" aria-label="Geser ke kiri">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <button id="slideNext" type="button" class="arrow-btn" aria-label="Geser ke kanan">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div id="shotsTrack" class="filmstrip-track"></div>
+
+            <!-- Kartu Inspeksi Edukatif Layar Aktif (Menyeimbangkan tinggi dengan video 9:16) -->
+            <div id="inspectorCard" class="inspector-card">
+              <div class="inspector-head">
+                <div>
+                  <span id="inspCat" class="insp-badge">Alur Alarm</span>
+                  <h3 id="inspTitle">Profil Pribadi &amp; Beranda Awal</h3>
+                </div>
+                <button id="inspZoomBtn" type="button" class="insp-zoom-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                  Perbesar Layar
+                </button>
+              </div>
+              <p id="inspDesc">Tangkapan layar asli perangkat: halaman sambutan 100% offline dengan input nama panggilan lokal serta ringkasan fitur Alarm Misi Tilawah, AI Simak Offline, dan Mushaf 30 Juz.</p>
+              <div class="insp-tip">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                <span id="inspTip">Tips: Tidak diperlukan pendaftaran akun cloud atau email; nama panggilan tersimpan lokal di ponsel Anda.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <!-- SEKSI V: INSTALASI, KALIBRASI OEM & FAQ 2 KOLOM SIMETRIS            -->
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <section id="cara-pasang" class="paper-section">
+      <div class="container">
+        <div class="editorial-head centered">
+          <div class="editorial-kicker symmetric">
+            <span class="kicker-line" aria-hidden="true"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+            <span>INSTALASI &amp; PERANGKAT</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+            <span class="kicker-line" aria-hidden="true"></span>
+          </div>
+          <h2 class="editorial-title">Tiga langkah sederhana menuju bangun subuh yang konsisten.</h2>
+        </div>
+
+        <ol class="install-grid">
+          <li>
+            <span class="rail-num">01</span>
+            <h3>Unduh Berkas APK</h3>
+            <p>Unduh <strong>AlarmTilawah-v1.0.39.apk</strong> (161.3 MB). Seluruh model AI suara Arab dan Mushaf 30 Juz telah tertanam di dalamnya.</p>
+          </li>
+          <li>
+            <span class="rail-num">02</span>
+            <h3>Izinkan &amp; Pasang</h3>
+            <p>Buka berkas dari notifikasi atau folder <em>Download</em>, aktifkan izin instalasi dari sumber ini, lalu ketuk <strong>Pasang</strong>.</p>
+          </li>
+          <li>
+            <span class="rail-num">03</span>
+            <h3>Kalibrasi Izin 1 Layar</h3>
+            <p>Buka menu <em>Izin Perangkat</em> di dalam aplikasi untuk mengaktifkan Notifikasi, Mikrofon, Alarm Tepat Waktu, dan Jangan Ganggu.</p>
+          </li>
+        </ol>
+
+        <!-- OEM Calibration Matrix -->
+        <div id="panduan-hp" class="oem-matrix">
+          <div class="oem-matrix-head">
+            <h3>Matriks Kalibrasi Perangkat (OEM)</h3>
+            <p>Pastikan alarm tidak pernah ditahan oleh penghemat baterai pabrikan.</p>
+            <div class="oem-tabs" role="tablist" aria-label="Pilih pabrikan smartphone">
+              <button type="button" class="oem-tab active" data-oem="vivo">Vivo / iQOO</button>
+              <button type="button" class="oem-tab" data-oem="xiaomi">Xiaomi / POCO</button>
+              <button type="button" class="oem-tab" data-oem="samsung">Samsung</button>
+              <button type="button" class="oem-tab" data-oem="oppo">OPPO / Realme</button>
+            </div>
+          </div>
+          <div id="oemPanel" class="oem-grid"></div>
+        </div>
+
+        <!-- Symmetrical 2-Column FAQ Grid -->
+        <div id="faq" class="faq-block">
+          <h3 class="faq-section-title">Pertanyaan Umum</h3>
+          <div class="faq-grid">
+            <details class="faq-card" open>
+              <summary>
+                <span>Mengapa ukuran berkas APK 161.3 MB?</span>
+                <svg class="faq-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </summary>
+              <p>Seluruh model AI penyimak Al-Qur'an offline (Zipformer 69 MB), database Mushaf 30 Juz lengkap, serta audio Adzan dan Murattal sudah tertanam penuh di dalam APK sehingga tidak butuh unduhan tambahan.</p>
+            </details>
+
+            <details class="faq-card" open>
+              <summary>
+                <span>Apakah suara bacaan dikirim ke server?</span>
+                <svg class="faq-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </summary>
+              <p>Tidak pernah. Seluruh pengenalan suara berlangsung secara lokal (<em>on-device</em>) di HP Anda. Tidak ada akun cloud, tidak ada pelacakan, dan bekerja 100% tanpa internet.</p>
+            </details>
+
+            <details class="faq-card">
+              <summary>
+                <span>Bagaimana saat mode Jangan Ganggu aktif?</span>
+                <svg class="faq-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </summary>
+              <p>Dengan izin Akses Jangan Ganggu, alarm tetap berbunyi nyaring saat fajar tiba. Begitu misi tilawah selesai, aplikasi otomatis mengembalikan mode DND ke kondisi sebelumnya.</p>
+            </details>
+
+            <details class="faq-card">
+              <summary>
+                <span>Apakah benar-benar gratis dan bebas iklan?</span>
+                <svg class="faq-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </summary>
+              <p>Ya. Alarm Tilawah diterbitkan sebagai <strong>Wakaf Digital</strong> yang gratis selamanya, tanpa iklan, tanpa langganan, dan tanpa fitur berbayar.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Band -->
+    <section class="closing-band">
+      <div class="container closing-inner">
+        <img src="assets/brand/Logo.png" alt="Logo Alarm Tilawah" class="closing-logo" />
+        <div class="closing-text">
+          <h2>Awali setiap fajar dengan tilawah.</h2>
+          <p>Wakaf Digital 100% gratis, offline penuh, dan bebas iklan untuk Android.</p>
+        </div>
+        <a href="https://github.com/razieclikhere-ai/alarm-tilawah/releases/download/v1.0.39/AlarmTilawah-v1.0.39.apk" data-apk-link download="AlarmTilawah-v1.0.39.apk" class="btn btn-brass btn-lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+          Unduh APK Resmi
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Colophon Footer -->
+  <footer class="colophon">
+    <div class="container colophon-grid">
+      <div>
+        <strong class="colophon-brand">Alarm Tilawah</strong>
+        <span>Wakaf Digital &middot; Pengembang: drg. Fakhrurrazi</span>
+      </div>
+      <div class="colophon-meta">
+        <span>Rilis <code>v1.0.39 (Build 40)</code></span>
+        <span>Android 7.0+ (ARM64)</span>
+        <span class="sha-inline">SHA-256: <code>472f123c...576cc</code></span>
+        <button id="copyHashBtn" type="button" class="copy-chip">Salin Checksum</button>
+        <a href="https://github.com/razieclikhere-ai/alarm-tilawah" target="_blank" rel="noopener" class="copy-chip">GitHub &amp; Rilis</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Download Bar -->
+  <div class="mobile-dock">
+    <div>
+      <strong>Alarm Tilawah v1.0.39</strong>
+      <span>161.3 MB &middot; Gratis &amp; Offline</span>
+    </div>
+    <a href="https://github.com/razieclikhere-ai/alarm-tilawah/releases/download/v1.0.39/AlarmTilawah-v1.0.39.apk" data-apk-link download="AlarmTilawah-v1.0.39.apk" class="btn btn-brass btn-sm">Unduh</a>
+  </div>
+
+  <!-- QR / LAN Modal (Real Scannable SVG QR Code) -->
+  <div id="qrModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" data-close="qrModal" aria-label="Tutup">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <h3 id="qrModalTitle">Buka &amp; Unduh di HP (QR)</h3>
+      <p id="qrModalSub" class="modal-sub">Pindai kode QR ini dengan kamera HP Android untuk membuka halaman resmi Alarm Tilawah dan mengunduh APK langsung.</p>
+      <div class="qr-card">
+        <img id="qrModalImg" src="assets/brand/qr-github.svg" alt="Kode QR menuju https://razieclikhere-ai.github.io/alarm-tilawah/" class="qr-img" />
+      </div>
+      <div id="lanUrlList" class="lan-list"></div>
+      <a href="https://github.com/razieclikhere-ai/alarm-tilawah/releases/download/v1.0.39/AlarmTilawah-v1.0.39.apk" data-apk-link download="AlarmTilawah-v1.0.39.apk" class="btn btn-brass" style="width:100%;">
+        Unduh Langsung di Perangkat Ini
+      </a>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightboxModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-box lightbox-box">
+      <button type="button" class="modal-close" data-close="lightboxModal" aria-label="Tutup">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <img id="lightboxImg" src="assets/screens/login.jpg" alt="Pratinjau Layar Penuh" />
+      <p id="lightboxTitle" class="lightbox-title"></p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <audio id="audioAdzan" src="assets/audio/adzan.ogg" preload="none" loop></audio>
+  <audio id="audioBeep" src="assets/audio/beep.wav" preload="none" loop></audio>
+  <audio id="audioMurattal" src="assets/audio/murattal.ogg" preload="none"></audio>
+
+  <script src="app.js?v=3"></script>
+</body>
+</html>
